@@ -64,9 +64,9 @@ const BentoCard = ({ src, title, description }) => {
 
 const Features = () => {
   return (
-    <section className="bg-black pb-52 mt-[-2px]">
+    <section className="bg-black py-40 mt-[-2px]">
       <div className="container mx-auto px-3 md:px-10">
-        <div className="px-5 py-32">
+        <div className="px-5 pb-32 pt-20">
           <p className="font-circular-web text-lg text-blue-50">
             Into the MetaGame
           </p>
