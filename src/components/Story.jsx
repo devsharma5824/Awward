@@ -75,7 +75,7 @@ const Story = () => {
               </div>
             </div>
           </div>
-          <div className="absolute top-[90%] left-1/2 -translate-x-1/2 flex w-fit flex-col items-center px-2 md:left-auto md:right-[10%] md:translate-x-0 md:items-end">
+          <div className="absolute top-[80%] left-1/2 -translate-x-1/2 flex w-fit flex-col items-center px-2 md:left-auto md:right-[10%] md:translate-x-0 md:items-end">
             <p className="max-w-sm text-center font-circular-web text-violet-50 md:text-start">
               Where realms converge, lies Zentry and the boundless pillar.
               Discover its secrets and shape your fate amidst infinite
